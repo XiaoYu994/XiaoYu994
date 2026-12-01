@@ -46,7 +46,7 @@
   <text x="34" y="80" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#78716C">HELLO, I'M</text>
 
   <!-- Signature lemon highlighter behind XiaoYu -->
-  <rect x="32" y="106" width="152" height="16" rx="5" fill="#FEF08A" />
+  <rect x="32" y="106" width="138" height="16" rx="5" fill="#FEF08A" />
   <text x="34" y="118" class="sans" font-size="38" font-weight="800" letter-spacing="-0.6" fill="#1F1E1B">XiaoYu</text>
 
   <!-- Role tag beside name -->
