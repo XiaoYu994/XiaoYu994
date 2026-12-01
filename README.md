@@ -10,12 +10,37 @@
 
 ### Selected Projects
 
-| 项目 | 简介与工程亮点 | 技术栈 |
-| :--- | :--- | :--- |
-| **[Ori · 折羽](https://github.com/XiaoYu994/ori)**<br><sub>自托管短链平台</sub> | 面向个人与团队的多租户短链平台，支持四级组织权限、高清二维码、多维度访客分析（来源/地域/设备/扫码对比）、API Key / Webhook 集成与恶意外链巡检，支持按需分档部署。 | `Go` `React` `TypeScript` `PostgreSQL` `Redis` `Docker` |
-| **[ShortLink](https://github.com/XiaoYu994/shortlink)**<br><sub>SaaS 短链平台</sub> | 覆盖短链创建、302 跳转、回收、封禁与恢复全生命周期（`v1.0.0`）；采用 Caffeine + Redis 多级缓存与布隆过滤、RocketMQ 异步统计（PV/UV/UIP）、冷热数据归档回温与 Prometheus / Grafana 可观测体系。 | `Java` `Spring Boot` `Vue` `Redis` `RocketMQ` `Prometheus` |
-| **[SAGE](https://github.com/XiaoYu994/SAGE)**<br><sub>影子流量沙盘</sub> | 面向研发、测试与联调环境，将 OpenAPI 剧本生成与并发任务执行、DDL 解析与依赖推断造数、API Key 鉴权限流审计以及 AI / LLM `HYBRID` 自动回退联调收敛于统一平台。 | `Java` `Spring Boot` `React` `TypeScript` `Vite` |
-| **[智维 · ZhiWei](https://github.com/XiaoYu994/ZhiWei)**<br><sub>AIOps 智能运维</sub> | 接入 Prometheus / Alertmanager 实时告警与腾讯云 CLS 日志，结合 Milvus 私有向量知识库与大模型推理，实现自动故障诊断、排查流程图生成、SSE 流式交互与案例知识沉淀。 | `Java` `Spring Boot` `Spring AI` `Milvus` `Prometheus` `Redis` |
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="18%">项目</th>
+      <th align="left" width="58%">简介与工程亮点</th>
+      <th align="left" width="24%">技术栈</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/XiaoYu994/ori"><strong>Ori · 折羽</strong></a><br><sub>自托管短链平台</sub></td>
+      <td>面向个人与团队的多租户短链平台，支持四级组织权限、高清二维码、多维度访客分析（来源/地域/设备/扫码对比）、API Key / Webhook 集成与恶意外链巡检，支持按需分档部署。</td>
+      <td><code>Go</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/XiaoYu994/shortlink"><strong>ShortLink</strong></a><br><sub>SaaS 短链平台</sub></td>
+      <td>覆盖短链创建、302 跳转、回收、封禁与恢复全生命周期（<code>v1.0.0</code>）；采用 Caffeine + Redis 多级缓存与布隆过滤、RocketMQ 异步统计（PV/UV/UIP）、冷热数据归档回温与 Prometheus / Grafana 可观测体系。</td>
+      <td><code>Java</code> <code>Spring&nbsp;Boot</code> <code>Vue</code> <code>Redis</code> <code>RocketMQ</code> <code>Prometheus</code></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/XiaoYu994/SAGE"><strong>SAGE</strong></a><br><sub>影子流量沙盘</sub></td>
+      <td>面向研发、测试与联调环境，将 OpenAPI 剧本生成与并发任务执行、DDL 解析与依赖推断造数、API Key 鉴权限流审计以及 AI / LLM <code>HYBRID</code> 自动回退联调收敛于统一平台。</td>
+      <td><code>Java</code> <code>Spring&nbsp;Boot</code> <code>React</code> <code>TypeScript</code> <code>Vite</code></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/XiaoYu994/ZhiWei"><strong>智维 · ZhiWei</strong></a><br><sub>AIOps 智能运维</sub></td>
+      <td>接入 Prometheus / Alertmanager 实时告警与腾讯云 CLS 日志，结合 Milvus 私有向量知识库与大模型推理，实现自动故障诊断、排查流程图生成、SSE 流式交互与案例知识沉淀。</td>
+      <td><code>Java</code> <code>Spring&nbsp;Boot</code> <code>Spring&nbsp;AI</code> <code>Milvus</code> <code>Prometheus</code> <code>Redis</code></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
