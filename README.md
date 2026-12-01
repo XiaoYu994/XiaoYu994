@@ -10,7 +10,7 @@
 ### Featured Work
 
 <p>
-  <a href="https://github.com/XiaoYu994/ori"><img src="https://raw.githubusercontent.com/XiaoYu994/ori/main/docs/assets/logo.svg" width="28" align="absmiddle" alt="Ori Logo" /></a>&nbsp;&nbsp;<strong><a href="https://github.com/XiaoYu994/ori">Ori · 折羽</a></strong>&nbsp;—&nbsp;把冗长网址折成轻巧纸飞机，高颜值、可自托管的多租户短链接与数据分析平台
+  <img src="https://raw.githubusercontent.com/XiaoYu994/ori/main/docs/assets/logo.svg" width="28" align="absmiddle" alt="Ori Logo" />&nbsp;&nbsp;<strong><a href="https://github.com/XiaoYu994/ori">Ori · 折羽</a></strong>&nbsp;—&nbsp;把冗长网址折成轻巧纸飞机，高颜值、可自托管的多租户短链接与数据分析平台
 </p>
 
 <p>
@@ -21,9 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/XiaoYu994/ori">
-    <img src="https://raw.githubusercontent.com/XiaoYu994/ori/main/docs/assets/preview-overview.png" alt="Ori · 折羽 组织数据概览" width="100%" />
-  </a>
+  <a href="https://github.com/XiaoYu994/ori"><img src="https://raw.githubusercontent.com/XiaoYu994/ori/main/docs/assets/preview-overview.png" alt="Ori · 折羽 组织数据概览" width="100%" /></a>
 </p>
 
 - **产品与权限体系完整**：支持多组织工作空间与四级权限、免密 / GitHub / OIDC 登录、高清二维码导出、API Key 与 Webhook 集成。
