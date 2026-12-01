@@ -10,12 +10,7 @@
 ### Featured Work
 
 <p>
-  <a href="https://github.com/XiaoYu994/ori">
-    <img src="https://raw.githubusercontent.com/XiaoYu994/ori/main/docs/assets/logo.svg" width="28" align="absmiddle" alt="Ori Logo" />
-  </a>
-  &nbsp;
-  <strong><a href="https://github.com/XiaoYu994/ori">Ori · 折羽</a></strong>
-  &nbsp;—&nbsp;把冗长网址折成轻巧纸飞机，高颜值、可自托管的多租户短链接与数据分析平台
+  <a href="https://github.com/XiaoYu994/ori"><img src="https://raw.githubusercontent.com/XiaoYu994/ori/main/docs/assets/logo.svg" width="28" align="absmiddle" alt="Ori Logo" /></a>&nbsp;&nbsp;<strong><a href="https://github.com/XiaoYu994/ori">Ori · 折羽</a></strong>&nbsp;—&nbsp;把冗长网址折成轻巧纸飞机，高颜值、可自托管的多租户短链接与数据分析平台
 </p>
 
 <p>
